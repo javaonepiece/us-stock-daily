@@ -1,0 +1,80 @@
+{
+  "date": "2026-12-16",
+  "indices": [
+    {
+      "code": "IXIC",
+      "name": "纳斯达克综指",
+      "point": 23448.5,
+      "pct": 1.48
+    },
+    {
+      "code": "NDX",
+      "name": "纳斯达克100",
+      "point": 26252.68,
+      "pct": 2.04
+    },
+    {
+      "code": "SPX",
+      "name": "标普500",
+      "point": 6974.08,
+      "pct": 1.17
+    }
+  ],
+  "sectors": [
+    {
+      "code": "XLK",
+      "name": "信息技术",
+      "pct": 2.99
+    },
+    {
+      "code": "XLC",
+      "name": "通信服务",
+      "pct": 0.73
+    },
+    {
+      "code": "XLY",
+      "name": "非必需消费品",
+      "pct": -0.29
+    },
+    {
+      "code": "XLP",
+      "name": "必需消费品",
+      "pct": -0.2
+    },
+    {
+      "code": "XLF",
+      "name": "金融",
+      "pct": 0.68
+    },
+    {
+      "code": "XLV",
+      "name": "医疗保健",
+      "pct": 0.26
+    },
+    {
+      "code": "XLI",
+      "name": "工业",
+      "pct": 0.58
+    },
+    {
+      "code": "XLE",
+      "name": "能源",
+      "pct": 0.4
+    },
+    {
+      "code": "XLB",
+      "name": "材料",
+      "pct": -0.13
+    },
+    {
+      "code": "XLRE",
+      "name": "房地产",
+      "pct": 0.57
+    },
+    {
+      "code": "XLU",
+      "name": "公用事业",
+      "pct": 0.17
+    }
+  ]
+}
