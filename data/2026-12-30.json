@@ -1,0 +1,86 @@
+{
+  "date": "2026-12-30",
+  "indices": [
+    {
+      "code": "IXIC",
+      "name": "纳斯达克综指",
+      "point": 24729.82,
+      "pct": -0.83
+    },
+    {
+      "code": "NDX",
+      "name": "纳斯达克100",
+      "point": 27555.18,
+      "pct": -0.72
+    },
+    {
+      "code": "SPX",
+      "name": "标普500",
+      "point": 7331.44,
+      "pct": -0.84
+    },
+    {
+      "code": "SOX",
+      "name": "费城半导体指数",
+      "point": 9491.35,
+      "pct": -1.49
+    }
+  ],
+  "sectors": [
+    {
+      "code": "XLK",
+      "name": "信息技术",
+      "pct": -0.63
+    },
+    {
+      "code": "XLC",
+      "name": "通信服务",
+      "pct": -1.31
+    },
+    {
+      "code": "XLY",
+      "name": "非必需消费品",
+      "pct": -0.62
+    },
+    {
+      "code": "XLP",
+      "name": "必需消费品",
+      "pct": -1.28
+    },
+    {
+      "code": "XLF",
+      "name": "金融",
+      "pct": -0.96
+    },
+    {
+      "code": "XLV",
+      "name": "医疗保健",
+      "pct": -0.56
+    },
+    {
+      "code": "XLI",
+      "name": "工业",
+      "pct": -0.73
+    },
+    {
+      "code": "XLE",
+      "name": "能源",
+      "pct": -0.7
+    },
+    {
+      "code": "XLB",
+      "name": "材料",
+      "pct": -1.7
+    },
+    {
+      "code": "XLRE",
+      "name": "房地产",
+      "pct": -1.29
+    },
+    {
+      "code": "XLU",
+      "name": "公用事业",
+      "pct": -1.35
+    }
+  ]
+}
